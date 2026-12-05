@@ -40,6 +40,13 @@ h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5.
 .char-img.dark{background:#182233}.char-img.dark img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
 .char-img.light{background:radial-gradient(circle at 50% 40%,#f6f2ea,#cfc8bd)}.char-img.light img{width:92%;height:auto}
 @media (max-width:420px){.char{grid-template-columns:96px 1fr}.char-img{width:96px;height:116px}}
+.en{margin-top:6px!important;font-size:.88rem!important;color:var(--muted);opacity:.85;font-style:italic}
+.sub{font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:.8rem;color:var(--accent);margin-left:6px}
+.h1en{font-family:"Space Grotesk",sans-serif;color:#f59a62;font-size:1.15rem;margin:-6px 0 18px}
+.mascot figcaption span{color:#8f99a8;font-size:.8rem}
+nav a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}
+nav a i{font-style:normal;font-family:"Space Grotesk",sans-serif;font-size:.65rem;letter-spacing:.06em;opacity:.75}
+@media (max-width:480px){nav a{margin-left:12px;font-size:.82rem}}
 .app-thumb{width:56px;height:56px;border-radius:12px;background:#e9e4db;float:right;margin:0 0 8px 12px}
 section{padding-block:44px;border-top:1px solid var(--line)}
 h2{font-size:1.3rem;margin:0 0 20px;display:flex;gap:10px;align-items:baseline}
@@ -60,7 +67,7 @@ footer a{color:var(--muted)}
 <body>
 <header><div class="wrap">
   <div class="logo">Onari<span>.</span>Creations</div>
-  <nav><a href="#business">事業</a><a href="#apps">アプリ</a><a href="#characters">キャラ</a><a href="#about">概要</a></nav>
+  <nav><a href="#business">事業<i>Business</i></a><a href="#apps">アプリ<i>Apps</i></a><a href="#characters">キャラ<i>Characters</i></a><a href="#about">概要<i>About</i></a></nav>
 </div></header>
 
 <div class="band">
@@ -68,12 +75,13 @@ footer a{color:var(--muted)}
     <div class="hero-text">
       <div class="eyebrow">Yokohama, Japan</div>
       <h1>現場の知恵を、<br>アプリに。</h1>
+      <p class="h1en">Know-how from the job site, built into apps.</p>
       <p class="lead">Onari Creations は、横浜を拠点に、建設・製造の現場で働く人の学習アプリと、オンライン販売者のための業務ツールを開発する個人事業です。<br>
       <span class="en">Onari Creations builds trade-skill learning apps for workers in Japan and practical tools for online sellers.</span></p>
     </div>
     <figure class="mascot">
       <div class="frame"><img src="/yosetsukun.webp" alt="雨の造船所を歩く溶接君" width="720" height="1080"></div>
-      <figcaption><b>溶接君</b> — 今日も現場へ。</figcaption>
+      <figcaption><b>溶接君</b> — 今日も現場へ。<br><span>Yosetsu-kun — off to the shipyard again today.</span></figcaption>
     </figure>
   </div>
 </div>
@@ -81,35 +89,35 @@ footer a{color:var(--muted)}
 <main class="wrap">
 
   <section id="business">
-    <h2>事業内容 <small>WHAT WE DO</small></h2>
+    <h2>事業内容 <small>What we do</small></h2>
     <div class="grid">
-      <div class="card"><h3>学習アプリ開発</h3><p>外国人技能実習生・特定技能者向けの資格試験対策RPGクイズアプリ「FORGEシリーズ」。溶接の現場経験をもとに制作しています。</p><span class="tag">Learning apps</span></div>
-      <div class="card"><h3>EC販売支援ツール</h3><p>Facebookライブで販売する事業者向けの注文・入金・顧客管理ツール「Seller Desk」を開発中です。</p><span class="tag">Seller tools</span></div>
-      <div class="card"><h3>SNS自動化</h3><p>Meta（Facebook / Messenger）やLINEの公式APIを使った、販売者向けの自動返信・投稿の仕組みづくり。</p><span class="tag">Automation</span></div>
+      <div class="card"><h3>学習アプリ開発 <span class="sub">Learning apps</span></h3><p>外国人技能実習生・特定技能者向けの資格試験対策RPGクイズアプリ「FORGEシリーズ」。溶接の現場経験をもとに制作しています。</p><p class="en">The FORGE series: RPG quiz apps that help foreign technical interns and skilled workers prepare for trade certification exams — built from real welding experience.</p></div>
+      <div class="card"><h3>EC販売支援ツール <span class="sub">Seller tools</span></h3><p>Facebookライブで販売する事業者向けの注文・入金・顧客管理ツール「Seller Desk」を開発中です。</p><p class="en">Seller Desk: order, payment and customer management for sellers who run Facebook Live sales (in development).</p></div>
+      <div class="card"><h3>SNS自動化 <span class="sub">Social automation</span></h3><p>Meta（Facebook / Messenger）やLINEの公式APIを使った、販売者向けの自動返信・投稿の仕組みづくり。</p><p class="en">Auto-reply and posting automation for sellers, built on the official Meta (Facebook / Messenger) and LINE APIs.</p></div>
     </div>
   </section>
 
   <section id="apps">
-    <h2>アプリ <small>PRODUCTS</small></h2>
+    <h2>アプリ <small>Products</small></h2>
     <div class="grid">
-      <div class="card"><img class="app-thumb" src="/weldon-smile.webp" alt="Weldon" width="56" height="56"><h3>WELDON'S FORGE</h3><p>溶接技能者のための学習RPG（日本語版）。</p><a href="https://weldons-forge.vercel.app" rel="noopener">アプリを開く →</a></div>
-      <div class="card"><h3>WELDON-EN</h3><p>Welding exam-prep RPG for international workers (English).</p><a href="https://play.google.com/store/apps/details?id=com.onaricreations.weldonsforge.en" rel="noopener">Google Play →</a></div>
-      <div class="card"><h3>Onari Auto Post / Seller Desk</h3><p>販売者のFacebookページ運用を助けるツール。現在テスト運用中です。</p><a href="/onari-privacy.html">プライバシーポリシー →</a></div>
+      <div class="card"><img class="app-thumb" src="/weldon-smile.webp" alt="Weldon" width="56" height="56"><h3>WELDON'S FORGE</h3><p>溶接技能者のための学習RPG（日本語版）。</p><p class="en">A learning RPG for welders (Japanese edition).</p><a href="https://weldons-forge.vercel.app" rel="noopener">アプリを開く / Open app →</a></div>
+      <div class="card"><h3>WELDON-EN</h3><p>溶接の試験対策RPG（英語版）。</p><p class="en">Welding exam-prep RPG for international workers (English edition).</p><a href="https://play.google.com/store/apps/details?id=com.onaricreations.weldonsforge.en" rel="noopener">Google Play →</a></div>
+      <div class="card"><h3>Onari Auto Post / Seller Desk</h3><p>販売者のFacebookページ運用を助けるツール。現在テスト運用中です。</p><p class="en">Tools that help sellers run their Facebook Pages. Currently in testing.</p><a href="/onari-privacy.html">プライバシーポリシー / Privacy Policy →</a></div>
     </div>
   </section>
 
   <section id="characters">
-    <h2>キャラクター <small>CHARACTERS</small></h2>
+    <h2>キャラクター <small>Characters</small></h2>
     <div class="chars">
       <div class="char"><div class="char-img dark"><img src="/yosetsukun.webp" alt="溶接君" width="720" height="1080"></div>
-        <div><h3>溶接君</h3><p>Onari Creations の顔。雨の日も夜勤の日も、造船所の現場へ向かう溶接工。火の玉の相棒といっしょに、働く人の毎日を見守っています。</p></div></div>
+        <div><h3>溶接君 <span class="sub">Yosetsu-kun</span></h3><p>Onari Creations の顔。雨の日も夜勤の日も、造船所の現場へ向かう溶接工。火の玉の相棒といっしょに、働く人の毎日を見守っています。</p><p class="en">The face of Onari Creations. Rain or night shift, he heads to the shipyard — with his little fireball buddy watching over every worker's day.</p></div></div>
       <div class="char"><div class="char-img light"><img src="/weldon-smile.webp" alt="Weldon" width="320" height="320"></div>
-        <div><h3>Weldon（ウェルドン）</h3><p>学習アプリ「WELDON'S FORGE」の案内役。溶接トーチの姿で、資格試験の勉強を楽しく応援します。</p></div></div>
+        <div><h3>Weldon <span class="sub">ウェルドン</span></h3><p>学習アプリ「WELDON'S FORGE」の案内役。溶接トーチの姿で、資格試験の勉強を楽しく応援します。</p><p class="en">The guide of WELDON'S FORGE. A friendly welding torch who cheers you on through exam study.</p></div></div>
     </div>
   </section>
 
   <section id="about">
-    <h2>事業者概要 <small>ABOUT</small></h2>
+    <h2>事業者概要 <small>About</small></h2>
     <table>
       <tr><th>屋号 / Business name</th><td>Onari Creations</td></tr>
       <tr><th>代表 / Owner</th><td>大成 淳（Jun Onari）</td></tr>
