@@ -47,6 +47,16 @@ h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5.
 nav a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}
 nav a i{font-style:normal;font-family:"Space Grotesk",sans-serif;font-size:.65rem;letter-spacing:.06em;opacity:.75}
 @media (max-width:480px){nav a{margin-left:12px;font-size:.82rem}}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:18px}
+.cred{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.cred b{font-family:"Space Grotesk",sans-serif;font-size:1.15rem;color:var(--accent)}
+.cred span{font-size:.9rem}.cred i{color:var(--muted);font-size:.8rem}
+.partner{background:linear-gradient(135deg,rgba(240,122,66,.10),transparent 60%),var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.partner h3{margin:2px 0 8px;font-size:1.15rem}.partner p{margin:0;color:var(--muted);font-size:.95rem}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.links a{border:1px solid var(--line);border-radius:99px;padding:4px 14px;font-size:.85rem;color:var(--fg);text-decoration:none}
+.sns{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.sns-item{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--fg);min-width:0}
+.sns-item:hover{border-color:var(--accent)}.sns-item b{font-size:.95rem}.sns-item span{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}
 .app-thumb{width:56px;height:56px;border-radius:12px;background:#e9e4db;float:right;margin:0 0 8px 12px}
 section{padding-block:44px;border-top:1px solid var(--line)}
 h2{font-size:1.3rem;margin:0 0 20px;display:flex;gap:10px;align-items:baseline}
@@ -67,7 +77,7 @@ footer a{color:var(--muted)}
 <body>
 <header><div class="wrap">
   <div class="logo">Onari<span>.</span>Creations</div>
-  <nav><a href="#business">事業<i>Business</i></a><a href="#apps">アプリ<i>Apps</i></a><a href="#characters">キャラ<i>Characters</i></a><a href="#about">概要<i>About</i></a></nav>
+  <nav><a href="#business">事業<i>Business</i></a><a href="#apps">アプリ<i>Apps</i></a><a href="#follow">SNS<i>Follow</i></a><a href="#about">概要<i>About</i></a></nav>
 </div></header>
 
 <div class="band">
@@ -113,6 +123,33 @@ footer a{color:var(--muted)}
         <div><h3>溶接君 <span class="sub">Yosetsu-kun</span></h3><p>Onari Creations の顔。雨の日も夜勤の日も、造船所の現場へ向かう溶接工。火の玉の相棒といっしょに、働く人の毎日を見守っています。</p><p class="en">The face of Onari Creations. Rain or night shift, he heads to the shipyard — with his little fireball buddy watching over every worker's day.</p></div></div>
       <div class="char"><div class="char-img light"><img src="/weldon-smile.webp" alt="Weldon" width="320" height="320"></div>
         <div><h3>Weldon <span class="sub">ウェルドン</span></h3><p>学習アプリ「WELDON'S FORGE」の案内役。溶接トーチの姿で、資格試験の勉強を楽しく応援します。</p><p class="en">The guide of WELDON'S FORGE. A friendly welding torch who cheers you on through exam study.</p></div></div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <h2>実績 <small>Credentials</small></h2>
+    <div class="creds">
+      <div class="cred"><b>2019〜</b><span>造船所の溶接工として独立（個人事業）<br><i>Independent shipyard welder since 2019</i></span></div>
+      <div class="cred"><b>Google Play</b><span>WELDON-EN を公開<br><i>WELDON-EN published on Google Play</i></span></div>
+      <div class="cred"><b>FORGE ×6</b><span>溶接・玉掛け・塗装・鉄工・大工などの学習アプリを開発<br><i>Learning apps for welding, rigging, painting, metalwork and carpentry</i></span></div>
+      <div class="cred"><b>Community</b><span>在日フィリピン人ワーカーのFacebookグループを運営<br><i>Runs a Facebook community for Filipino workers in Japan</i></span></div>
+    </div>
+    <div class="partner">
+      <div class="partner-head"><span class="eyebrow">Partner</span><h3>FJS from Japan Store</h3></div>
+      <p>日本の古着・バッグ・フィギュア・コスメをフィリピンへ届けるオンラインショップ。Onari Creations の販売支援ツール「Seller Desk」を実際の販売で試しています。</p>
+      <p class="en">An online shop delivering Japanese preloved clothing, bags, figures and cosmetics to the Philippines — the first real-world user of our Seller Desk tool.</p>
+      <div class="links" id="fjs-links"></div>
+    </div>
+  </section>
+
+  <section id="follow">
+    <h2>SNS <small>Follow us</small></h2>
+    <div class="sns">
+      <a class="sns-item" href="https://www.instagram.com/onaricreations/" rel="noopener"><b>Instagram</b><span>@onaricreations</span></a>
+      <a class="sns-item" href="https://www.facebook.com/1342658825601783" rel="noopener"><b>Facebook</b><span>Onari Creations</span></a>
+      <a class="sns-item" href="https://www.facebook.com/groups/3857756744366811" rel="noopener"><b>Facebook Group</b><span>Pinoy Skilled Workers in Japan</span></a>
+      <a class="sns-item" href="https://note.com/onari_creations" rel="noopener"><b>note</b><span>onari_creations</span></a>
+      <a class="sns-item" href="https://x.com/onaricreatons" rel="noopener"><b>X</b><span>@onaricreatons</span></a>
     </div>
   </section>
 
