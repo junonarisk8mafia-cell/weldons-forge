@@ -17,7 +17,17 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 .logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.02em}
 .logo span{color:var(--accent)}
 nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.9rem}
-.hero{padding-block:72px 56px}
+.hero{padding-block:64px 52px;display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:center}
+.hero-text{min-width:0}
+.mascot{margin:0;position:relative;text-align:center}
+.spot{width:260px;height:260px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 50% 42%,#f3efe8 0%,#c9c3b9 55%,#2b3340 100%);box-shadow:0 0 0 6px var(--card),0 0 0 7px var(--line),0 18px 40px rgba(217,84,30,.18);overflow:hidden;display:grid;place-items:center}
+.spot img{width:92%;height:auto;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.spot img{animation:none}}
+.bubble{position:absolute;top:-6px;left:-6px;background:var(--accent);color:#fff;font-weight:700;font-size:.9rem;line-height:1.3;padding:8px 14px;border-radius:14px 14px 14px 2px;z-index:1;transform:rotate(-4deg)}
+.bubble small{font-weight:400;opacity:.9}
+.mascot figcaption{margin-top:14px;font-size:.8rem;color:var(--muted)}
+@media (max-width:720px){.hero{grid-template-columns:1fr;padding-block:40px}.mascot{order:-1}.spot{width:200px;height:200px}.bubble{left:calc(50% - 150px)}}
 .eyebrow{font-family:"Space Grotesk",sans-serif;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700}
 h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.2;margin:.4em 0 .5em;text-wrap:balance}
 .lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
@@ -45,10 +55,17 @@ footer a{color:var(--muted)}
 
 <main class="wrap">
   <div class="hero">
-    <div class="eyebrow">Yokohama, Japan</div>
-    <h1>現場の知恵を、アプリに。</h1>
-    <p class="lead">Onari Creations は、横浜を拠点に、建設・製造の現場で働く人の学習アプリと、オンライン販売者のための業務ツールを開発する個人事業です。<br>
-    Onari Creations builds trade-skill learning apps for workers in Japan and practical tools for online sellers.</p>
+    <div class="hero-text">
+      <div class="eyebrow">Yokohama, Japan</div>
+      <h1>現場の知恵を、アプリに。</h1>
+      <p class="lead">Onari Creations は、横浜を拠点に、建設・製造の現場で働く人の学習アプリと、オンライン販売者のための業務ツールを開発する個人事業です。<br>
+      Onari Creations builds trade-skill learning apps for workers in Japan and practical tools for online sellers.</p>
+    </div>
+    <figure class="mascot">
+      <div class="bubble">いらっしゃい！<br><small>Welcome!</small></div>
+      <div class="spot"><img src="/weldon-smile.webp" alt="溶接くん（Onari Creations のマスコット）" width="320" height="320"></div>
+      <figcaption>マスコット「溶接くん」</figcaption>
+    </figure>
   </div>
 
   <section id="business">
