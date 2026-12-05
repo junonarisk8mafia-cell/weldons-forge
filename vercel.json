@@ -1,9 +1,10 @@
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "/",
       "has": [{ "type": "host", "value": "onaricreations.com" }],
-      "destination": "/company.html"
-    }
+      "dest": "/company.html"
+    },
+    { "handle": "filesystem" }
   ]
 }
