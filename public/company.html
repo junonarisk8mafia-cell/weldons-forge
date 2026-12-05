@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onari Creations</title>
+<meta name="description" content="Onari Creations — Yokohama-based developer of trade-skill learning apps and tools for online sellers. 横浜の個人事業、アプリ開発とEC支援。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#f6f4f0;--fg:#1c1f26;--muted:#5d6370;--line:#ddd8cf;--card:#fffdf9;--accent:#d9541e;--steel:#2f4a63}
+@media (prefers-color-scheme:dark){:root{--bg:#14171c;--fg:#ece9e3;--muted:#a3a8b2;--line:#2c313a;--card:#1b1f26;--accent:#f07a42;--steel:#8fb3d4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.75}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.02em}
+.logo span{color:var(--accent)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.9rem}
+.hero{padding-block:72px 56px}
+.eyebrow{font-family:"Space Grotesk",sans-serif;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.2;margin:.4em 0 .5em;text-wrap:balance}
+.lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+section{padding-block:44px;border-top:1px solid var(--line)}
+h2{font-size:1.3rem;margin:0 0 20px;display:flex;gap:10px;align-items:baseline}
+h2 small{font-family:"Space Grotesk",sans-serif;color:var(--muted);font-weight:500;font-size:.85rem;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.72rem;border:1px solid var(--line);border-radius:99px;padding:1px 10px;margin-top:12px;color:var(--steel)}
+.card a{color:var(--accent);font-weight:700;text-decoration:none;font-size:.9rem;display:inline-block;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:30%;color:var(--muted);font-weight:400}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.85rem}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Onari<span>.</span>Creations</div>
+  <nav><a href="#business">事業</a><a href="#apps">アプリ</a><a href="#about">概要</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Yokohama, Japan</div>
+    <h1>現場の知恵を、アプリに。</h1>
+    <p class="lead">Onari Creations は、横浜を拠点に、建設・製造の現場で働く人の学習アプリと、オンライン販売者のための業務ツールを開発する個人事業です。<br>
+    Onari Creations builds trade-skill learning apps for workers in Japan and practical tools for online sellers.</p>
+  </div>
+
+  <section id="business">
+    <h2>事業内容 <small>WHAT WE DO</small></h2>
+    <div class="grid">
+      <div class="card"><h3>学習アプリ開発</h3><p>外国人技能実習生・特定技能者向けの資格試験対策RPGクイズアプリ「FORGEシリーズ」。溶接の現場経験をもとに制作しています。</p><span class="tag">Learning apps</span></div>
+      <div class="card"><h3>EC販売支援ツール</h3><p>Facebookライブで販売する事業者向けの注文・入金・顧客管理ツール「Seller Desk」を開発中です。</p><span class="tag">Seller tools</span></div>
+      <div class="card"><h3>SNS自動化</h3><p>Meta（Facebook / Messenger）やLINEの公式APIを使った、販売者向けの自動返信・投稿の仕組みづくり。</p><span class="tag">Automation</span></div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2>アプリ <small>PRODUCTS</small></h2>
+    <div class="grid">
+      <div class="card"><h3>WELDON'S FORGE</h3><p>溶接技能者のための学習RPG（日本語版）。</p><a href="https://weldons-forge.vercel.app" rel="noopener">アプリを開く →</a></div>
+      <div class="card"><h3>WELDON-EN</h3><p>Welding exam-prep RPG for international workers (English).</p><a href="https://play.google.com/store/apps/details?id=com.onaricreations.weldonsforge.en" rel="noopener">Google Play →</a></div>
+      <div class="card"><h3>Onari Auto Post / Seller Desk</h3><p>販売者のFacebookページ運用を助けるツール。現在テスト運用中です。</p><a href="/onari-privacy.html">プライバシーポリシー →</a></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>事業者概要 <small>ABOUT</small></h2>
+    <table>
+      <tr><th>屋号 / Business name</th><td>Onari Creations</td></tr>
+      <tr><th>代表 / Owner</th><td>大成 淳（Jun Onari）</td></tr>
+      <tr><th>形態 / Type</th><td>個人事業主（Sole proprietorship）</td></tr>
+      <tr><th>所在地 / Location</th><td>神奈川県横浜市南区（Minami-ku, Yokohama, Kanagawa, Japan）</td></tr>
+      <tr><th>お問い合わせ / Contact</th><td>junonarisk8mafia@gmail.com</td></tr>
+    </table>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Onari Creations ・ <a href="/onari-privacy.html">Privacy Policy</a> ・ <a href="/onari-privacy.html#data-deletion">Data Deletion</a></div></footer>
+</body>
+</html>
