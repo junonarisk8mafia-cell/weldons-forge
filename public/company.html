@@ -32,6 +32,14 @@ nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.9rem}
 .eyebrow{font-family:"Space Grotesk",sans-serif;color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700}
 h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.2;margin:.4em 0 .5em;text-wrap:balance}
 .lead{font-size:1.08rem;color:var(--muted);max-width:62ch}
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.char{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.char h3{margin:0 0 6px;font-size:1.05rem}
+.char p{margin:0;color:var(--muted);font-size:.92rem}
+.char-img{width:120px;height:140px;border-radius:10px;overflow:hidden;display:grid;place-items:center}
+.char-img.dark{background:#182233}.char-img.dark img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.char-img.light{background:radial-gradient(circle at 50% 40%,#f6f2ea,#cfc8bd)}.char-img.light img{width:92%;height:auto}
+@media (max-width:420px){.char{grid-template-columns:96px 1fr}.char-img{width:96px;height:116px}}
 .app-thumb{width:56px;height:56px;border-radius:12px;background:#e9e4db;float:right;margin:0 0 8px 12px}
 section{padding-block:44px;border-top:1px solid var(--line)}
 h2{font-size:1.3rem;margin:0 0 20px;display:flex;gap:10px;align-items:baseline}
@@ -52,7 +60,7 @@ footer a{color:var(--muted)}
 <body>
 <header><div class="wrap">
   <div class="logo">Onari<span>.</span>Creations</div>
-  <nav><a href="#business">事業</a><a href="#apps">アプリ</a><a href="#about">概要</a></nav>
+  <nav><a href="#business">事業</a><a href="#apps">アプリ</a><a href="#characters">キャラ</a><a href="#about">概要</a></nav>
 </div></header>
 
 <div class="band">
@@ -87,6 +95,16 @@ footer a{color:var(--muted)}
       <div class="card"><img class="app-thumb" src="/weldon-smile.webp" alt="Weldon" width="56" height="56"><h3>WELDON'S FORGE</h3><p>溶接技能者のための学習RPG（日本語版）。</p><a href="https://weldons-forge.vercel.app" rel="noopener">アプリを開く →</a></div>
       <div class="card"><h3>WELDON-EN</h3><p>Welding exam-prep RPG for international workers (English).</p><a href="https://play.google.com/store/apps/details?id=com.onaricreations.weldonsforge.en" rel="noopener">Google Play →</a></div>
       <div class="card"><h3>Onari Auto Post / Seller Desk</h3><p>販売者のFacebookページ運用を助けるツール。現在テスト運用中です。</p><a href="/onari-privacy.html">プライバシーポリシー →</a></div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <h2>キャラクター <small>CHARACTERS</small></h2>
+    <div class="chars">
+      <div class="char"><div class="char-img dark"><img src="/yosetsukun.webp" alt="溶接君" width="720" height="1080"></div>
+        <div><h3>溶接君</h3><p>Onari Creations の顔。雨の日も夜勤の日も、造船所の現場へ向かう溶接工。火の玉の相棒といっしょに、働く人の毎日を見守っています。</p></div></div>
+      <div class="char"><div class="char-img light"><img src="/weldon-smile.webp" alt="Weldon" width="320" height="320"></div>
+        <div><h3>Weldon（ウェルドン）</h3><p>学習アプリ「WELDON'S FORGE」の案内役。溶接トーチの姿で、資格試験の勉強を楽しく応援します。</p></div></div>
     </div>
   </section>
 
