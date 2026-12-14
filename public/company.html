@@ -66,7 +66,9 @@ h1{font-family:"Space Grotesk","Noto Sans JP",sans-serif;font-size:clamp(2rem,5.
 .mascot figcaption span{color:#8f99a8;font-size:.8rem}
 nav a{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}
 nav a i{font-style:normal;font-family:"Space Grotesk",sans-serif;font-size:.65rem;letter-spacing:.06em;opacity:.75}
-@media (max-width:480px){nav a{margin-left:12px;font-size:.82rem}}
+@media (max-width:480px){header .wrap{gap:10px}.logo{font-size:1.05rem;white-space:nowrap}nav{display:flex;flex-wrap:nowrap}nav a{margin-left:12px;font-size:.82rem;white-space:nowrap}nav a i{display:none}}
+@media (max-width:360px){.logo{font-size:.95rem}nav a{margin-left:9px;font-size:.78rem}}
+.mail{color:var(--accent);font-weight:700;text-decoration:none;overflow-wrap:break-word}.mail:hover{text-decoration:underline}
 .creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:18px}
 .cred{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
 .cred b{font-family:"Space Grotesk",sans-serif;font-size:1.15rem;color:var(--accent)}
@@ -185,7 +187,7 @@ footer a{color:var(--muted)}
       <tr><th>代表 / Owner</th><td>大成 淳（Jun Onari）</td></tr>
       <tr><th>形態 / Type</th><td>個人事業主（Sole proprietorship）</td></tr>
       <tr><th>所在地 / Location</th><td>神奈川県横浜市南区（Minami-ku, Yokohama, Kanagawa, Japan）</td></tr>
-      <tr><th>お問い合わせ / Contact</th><td>junonarisk8mafia@gmail.com</td></tr>
+      <tr><th>お問い合わせ / Contact</th><td><a class="mail" href="mailto:junonarisk8mafia@gmail.com?subject=Onari%20Creations%20%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">junonarisk8mafia<wbr>@gmail.com</a></td></tr>
     </table>
   </section>
 </main>
